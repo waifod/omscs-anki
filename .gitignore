@@ -5,6 +5,7 @@ __pycache__/
 # Image cache: fetched on demand from assets.omscs.io by the build scripts,
 # embedded into the .apkg, so not committed.
 cs6200/src/media/
+cs6290/src/media/
 
 # Scratch
 *.tmp
