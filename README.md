@@ -8,6 +8,7 @@ Each course lives in its own folder, keyed by its course identifier:
 | Folder | Course |
 |---|---|
 | [`cs6200/`](cs6200/) | CS 6200 Graduate Introduction to Operating Systems (GIOS) |
+| [`cs6290/`](cs6290/) | CS 6290 High Performance Computer Architecture (HPCA) |
 
 Within a course folder, `decks/` holds the built `.apkg` files you import into
 Anki, and `src/` holds the card sources and the scripts that build them. See the
@@ -31,16 +32,19 @@ The decks are reproducible from the sources in each `src/`. The scripts use
 [uv](https://docs.astral.sh/uv/):
 
 ```
-cd cs6200/src
+cd cs6200/src        # or cs6290/src
 uv run --no-project --with genanki==0.13.1 python build.py
 ```
 
-Lecture diagrams are fetched on demand from `assets.omscs.io` into a
+Lecture diagrams (CS 6200) are fetched on demand from `assets.omscs.io` into a
 git-ignored local cache on first build; they are then embedded in the `.apkg`.
 
 ## Provenance
 
-The card content is derived from the public community lecture notes at
-[omscs-notes.com](https://www.omscs-notes.com/) (the
-[omscs-notes-notes](https://github.com/m4ttsch/omscs-notes-notes) repository),
-reorganized into spaced-repetition cards.
+- `cs6200/`: derived from the public community lecture notes at
+  [omscs-notes.com](https://www.omscs-notes.com/) (the
+  [omscs-notes-notes](https://github.com/m4ttsch/omscs-notes-notes) repository),
+  reorganized into spaced-repetition cards.
+- `cs6290/`: derived from the CS 6290 notes in
+  [waifod/omscs-notes](https://github.com/waifod/omscs-notes) (`cs6290-hpca/`,
+  CC BY-NC-SA 4.0); the cards carry the same license. See `cs6290/README.md`.
